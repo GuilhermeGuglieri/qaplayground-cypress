@@ -25,6 +25,15 @@ jobs:
       - name: Run Cypress tests
         run: npx cypress run
 
+      - name: Upload Mochawesome report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cypress-mochawesome-report
+          path: cypress/reports/
+          if-no-files-found: warn
+          retention-days: 14
+
       - name: Upload Cypress screenshots
         if: failure()
         uses: actions/upload-artifact@v4
