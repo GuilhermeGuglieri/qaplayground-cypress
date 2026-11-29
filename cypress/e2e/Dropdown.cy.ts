@@ -1,0 +1,15 @@
+describe('Dropdown Practice', () => {
+  it('Dropdown', () => {
+    cy.visit('/basic/dropdown')
+    cy.get('#country').should('be.enabled').select('Germany').should('have.value', 'Germany')
+    cy.get('.result').eq(0).should('have.text', 'Selected country: Germany')
+    cy.get('#country').should('be.enabled').select('United Kingdom').should('have.value', 'United Kingdom')
+    cy.get('.result').eq(0).should('have.text', 'Selected country: United Kingdom')
+    cy.get('#languages').should('be.enabled').select(['English', 'German', 'Spanish'])
+    cy.get('.result').eq(1).should('have.text', 'Selected languages: English, German, Spanish')
+    cy.get('#shirt-size-button').should('be.enabled').click()
+    cy.get('.custom-select-list > :nth-child(1)')
+    cy.get('[role="option"]').contains('Medium').should('be.visible').click()
+    cy.get('.result').eq(2).should('have.text', 'Selected size: Medium')
+  })
+})
