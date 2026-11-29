@@ -35,4 +35,3 @@ npx cypress run
 - `cypress/fixtures/` — dados usados nos testes
 - `cypress/support/` — comandos e configuração de suporte
 - `cypress.config.js` — configuração do Cypress e URL base
-```
