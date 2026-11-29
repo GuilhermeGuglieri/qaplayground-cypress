@@ -20,8 +20,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run Cypress tests
-        run: npx cypress run
+      - name: Run Cypress Chrome tests
+        run: npx cypress run --browser chrome
+
+      - name: Run Cypress Firefox tests
+        run: npx cypress run --browser firefox
 
       - name: Upload Mochawesome report
         if: always()
