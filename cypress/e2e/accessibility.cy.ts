@@ -74,7 +74,7 @@ describe('Accessibility Tree Practice', () => {
       .should('have.text', 'Code SAVE10 applied')
   }),
 
-    it.only('Notifications', () => {
+    it('Notifications', () => {
     cy.visit('/locators/accessibility-tree')
     cy.findByRole('checkbox', { name: 'Email' }).should('be.checked')
     cy.findByRole('checkbox', { name: 'SMS' }).should('not.be.checked').check()
