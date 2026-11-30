@@ -1,5 +1,4 @@
 
-```markdown
 # Testes E2E com Cypress
 
 Projeto de automação de testes end-to-end usando Cypress e TypeScript, com testes para o site [QA Playground](https://playwright-playground.com).

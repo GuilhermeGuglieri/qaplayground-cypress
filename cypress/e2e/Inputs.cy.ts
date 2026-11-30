@@ -1,5 +1,5 @@
-describe('Buttons Practice', () => {
-    it('Buttons', () => {
+describe('Input fields Practice', () => {
+    it('Input fields', () => {
         cy.visit('/basic/inputs')
         cy.get('[data-testid="username-input"]').should('be.enabled').type('Testuser Name')
         cy.get('[data-testid="username-result"]').should('have.text', 'You entered: Testuser Name')
